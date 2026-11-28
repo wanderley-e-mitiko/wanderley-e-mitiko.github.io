@@ -26,22 +26,8 @@
     if (menu.classList.contains('show')) bootstrap.Collapse.getOrCreateInstance(menu).hide();
   }));
 
-  // COLE A URL pública do Google Forms aqui quando o formulário estiver pronto.
-  // Exemplo: https://docs.google.com/forms/d/e/SEU_ID/viewform
-  const RSVP_FORM_URL = '';
-  const rsvpLink = document.getElementById('rsvp-link');
-  const rsvpNote = document.getElementById('rsvp-note');
-  if (RSVP_FORM_URL) {
-    rsvpLink.href = RSVP_FORM_URL;
-    rsvpLink.target = '_blank';
-    rsvpLink.rel = 'noopener';
-    rsvpNote.textContent = 'Você será direcionado ao formulário de confirmação.';
-  } else {
-    rsvpLink.addEventListener('click', event => {
-      event.preventDefault();
-      rsvpNote.textContent = 'O formulário ainda está sendo preparado. Em breve disponibilizaremos o link!';
-    });
-  }
+  // O RSVP agora é uma página própria (rsvp.html).
+  // A navegação é feita diretamente pelo href do botão.
 
   // Cópia da chave Pix fictícia para testar a interação. Substituir antes da publicação.
   const copyPix = document.getElementById('copy-pix');
