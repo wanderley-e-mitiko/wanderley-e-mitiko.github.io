@@ -2,32 +2,424 @@
     "pix": {
         "chave": "+5511984716640",
         "nome": "WANDERLEY E MITIKO",
-        "cidade": "SÃO PAULO"
+        "cidade": "SAO PAULO"
     },
     "presentes": [
         {
-            "id": "cafe",
-            "nome": "Café da manhã dos campeões",
-            "descricao": "Um café especial para começar a lua de mel.",
+            "id": "meias-trilha",
+            "nome": "Meias de poliamida para trilha",
+            "descricao": "Para manter os pés confortáveis na nossa próxima jornada de trilha.",
+            "valor": 80.0,
+            "imagem": "img/meias-trilha.jpg",
+            "pix": "00020101021126700014br.gov.bcb.pix0114+55119847166400230MEIAS DE POLIAMIDA PARA TRILHA520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62150511MEIASTRILHA6304ED84"
+        },
+        {
+            "id": "robo-aspirador",
+            "nome": "Robô aspirador",
+            "descricao": "Nosso novo funcionário da casa: trabalha enquanto a gente descansa.",
+            "valor": 500.0,
+            "imagem": "img/robo-aspirador.jpg",
+            "pix": "00020101021126540014br.gov.bcb.pix0114+55119847166400214ROBO ASPIRADOR5204000053039865406500.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513ROBOASPIRADOR63040071"
+        },
+        {
+            "id": "pedacinho-aurora",
+            "nome": "Um pedacinho da Aurora Boreal",
+            "descricao": "Uma contribuição para realizar o sonho de contemplar as luzes do norte.",
+            "valor": 250.0,
+            "imagem": "img/pedacinho-aurora.jpg",
+            "pix": "00020101021126690014br.gov.bcb.pix0114+55119847166400229UM PEDACINHO DA AURORA BOREAL5204000053039865406250.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515PEDACINHOAURORA630472D3"
+        },
+        {
+            "id": "caminho-santiago",
+            "nome": "Caminho de Santiago",
+            "descricao": "Uma contribuição para nossa jornada de fé, caminhada e descobertas.",
+            "valor": 300.0,
+            "imagem": "img/caminho-santiago.jpg",
+            "pix": "00020101021126590014br.gov.bcb.pix0114+55119847166400219CAMINHO DE SANTIAGO5204000053039865406300.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515CAMINHOSANTIAGO63046171"
+        },
+        {
+            "id": "dia-disney",
+            "nome": "Dia de magia na Disney",
+            "descricao": "Para viver um dia mágico no mundo encantado da Disney.",
+            "valor": 300.0,
+            "imagem": "img/dia-disney.jpg",
+            "pix": "00020101021126620014br.gov.bcb.pix0114+55119847166400222DIA DE MAGIA NA DISNEY5204000053039865406300.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62130509DIADISNEY63041762"
+        },
+        {
+            "id": "machu-picchu",
+            "nome": "Machu Picchu",
+            "descricao": "Uma ajuda para explorar as paisagens e a história do Peru.",
+            "valor": 350.0,
+            "imagem": "img/machu-picchu.jpg",
+            "pix": "00020101021126520014br.gov.bcb.pix0114+55119847166400212MACHU PICCHU5204000053039865406350.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62150511MACHUPICCHU6304AC99"
+        },
+        {
+            "id": "combustivel-aventuras",
+            "nome": "Combustível para aventuras",
+            "descricao": "Um empurrãozinho para colocar nossas próximas aventuras na estrada.",
+            "valor": 100.0,
+            "imagem": "img/combustivel-aventuras.jpg",
+            "pix": "00020101021126660014br.gov.bcb.pix0114+55119847166400226COMBUSTIVEL PARA AVENTURAS5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62240520COMBUSTIVELAVENTURAS630488D6"
+        },
+        {
+            "id": "patrocinio-viagem",
+            "nome": "Patrocínio da próxima viagem",
+            "descricao": "Patrocínio oficial para tirar mais uma viagem dos sonhos do papel.",
+            "valor": 1000.0,
+            "imagem": "img/patrocinio-viagem.jpg",
+            "pix": "00020101021126680014br.gov.bcb.pix0114+55119847166400228PATROCINIO DA PROXIMA VIAGEM52040000530398654071000.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62200516PATROCINIOVIAGEM630498B1"
+        },
+        {
+            "id": "safari-africa",
+            "nome": "Safari na África",
+            "descricao": "Uma contribuição para conhecer de perto a vida selvagem africana.",
+            "valor": 500.0,
+            "imagem": "img/safari-africa.jpg",
+            "pix": "00020101021126560014br.gov.bcb.pix0114+55119847166400216SAFARI NA AFRICA5204000053039865406500.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62160512SAFARIAFRICA63041342"
+        },
+        {
+            "id": "foz-iguacu",
+            "nome": "Foz do Iguaçu",
+            "descricao": "Uma ajuda para conhecer as cataratas e viver essa aventura juntos.",
+            "valor": 200.0,
+            "imagem": "img/foz-iguacu.jpg",
+            "pix": "00020101021126530014br.gov.bcb.pix0114+55119847166400213FOZ DO IGUACU5204000053039865406200.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62130509FOZIGUACU6304A766"
+        },
+        {
+            "id": "pedalinho",
+            "nome": "Passeio romântico de pedalinho",
+            "descricao": "Um passeio tranquilo, romântico e com trabalho em equipe para remar.",
             "valor": 50.0,
-            "imagem": "img/cafe.jpg",
-            "pix": "00020101021126660014br.gov.bcb.pix0114+55119847166400226CAFE DA MANHA DOS CAMPEOES520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62080504CAFE6304D820"
+            "imagem": "img/pedalinho.jpg",
+            "pix": "00020101021126700014br.gov.bcb.pix0114+55119847166400230PASSEIO ROMANTICO DE PEDALINHO520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62130509PEDALINHO630443D3"
         },
         {
-            "id": "jantar",
-            "nome": "Jantar romântico no Letácio",
-            "descricao": "Uma noite especial para os recém-casados.",
+            "id": "safari-zoologico",
+            "nome": "Safari no zoológico",
+            "descricao": "Um dia de passeio para conhecer os animais e se divertir.",
+            "valor": 100.0,
+            "imagem": "img/safari-zoologico.jpg",
+            "pix": "00020101021126590014br.gov.bcb.pix0114+55119847166400219SAFARI NO ZOOLOGICO5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515SAFARIZOOLOGICO63045EC2"
+        },
+        {
+            "id": "turista-cidade",
+            "nome": "Dia de turista na própria cidade",
+            "descricao": "Para explorar nossa cidade como se estivéssemos viajando.",
+            "valor": 80.0,
+            "imagem": "img/turista-cidade.jpg",
+            "pix": "00020101021126720014br.gov.bcb.pix0114+55119847166400232DIA DE TURISTA NA PROPRIA CIDADE520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513TURISTACIDADE63042E2C"
+        },
+        {
+            "id": "corrida-dupla",
+            "nome": "Corrida romântica em dupla",
+            "descricao": "Uma prova de amor, parceria e fôlego até a linha de chegada.",
             "valor": 120.0,
-            "imagem": "img/jantar.jpg",
-            "pix": "00020101021126670014br.gov.bcb.pix0114+55119847166400227JANTAR ROMANTICO NO LETACIO5204000053039865406120.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62100506JANTAR63047F71"
+            "imagem": "img/corrida-dupla.jpg",
+            "pix": "00020101021126660014br.gov.bcb.pix0114+55119847166400226CORRIDA ROMANTICA EM DUPLA5204000053039865406120.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62160512CORRIDADUPLA63047601"
         },
         {
-            "id": "lua",
-            "nome": "Uma noite de lua de mel quente em um AirBnB sem ar condicionado",
-            "descricao": "Uma contribuição para uma noite inesquecível.",
+            "id": "desafio-recem-casados",
+            "nome": "Desafio dos recém-casados",
+            "descricao": "Uma atividade para testar nossa sintonia e espírito competitivo.",
+            "valor": 100.0,
+            "imagem": "img/desafio-recem-casados.jpg",
+            "pix": "00020101021126650014br.gov.bcb.pix0114+55119847166400225DESAFIO DOS RECEM-CASADOS5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62230519DESAFIORECEMCASADOS630453B7"
+        },
+        {
+            "id": "experiencia-surf",
+            "nome": "Experiência Surf",
+            "descricao": "Pegando onda juntos: uma aventura para testar equilíbrio e coragem.",
+            "valor": 240.0,
+            "imagem": "img/experiencia-surf.jpg",
+            "pix": "00020101021126560014br.gov.bcb.pix0114+55119847166400216EXPERIENCIA SURF5204000053039865406240.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515EXPERIENCIASURF6304E41F"
+        },
+        {
+            "id": "danca-salao",
+            "nome": "Aula de dança de salão",
+            "descricao": "Para aprender passos novos e arrasar juntos na pista.",
+            "valor": 120.0,
+            "imagem": "img/danca-salao.jpg",
+            "pix": "00020101021126620014br.gov.bcb.pix0114+55119847166400222AULA DE DANCA DE SALAO5204000053039865406120.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62140510DANCASALAO63047031"
+        },
+        {
+            "id": "kart",
+            "nome": "Kart",
+            "descricao": "Uma corrida para descobrir quem é o piloto da família. Quem perde paga o jantar!",
             "valor": 150.0,
-            "imagem": "img/lua.jpg",
-            "pix": "00020101021126670014br.gov.bcb.pix0114+55119847166400227JANTAR ROMANTICO NO LETACIO5204000053039865406120.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62100506JANTAR63047F71"
+            "imagem": "img/kart.jpg",
+            "pix": "00020101021126440014br.gov.bcb.pix0114+55119847166400204KART5204000053039865406150.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62080504KART6304DBEF"
+        },
+        {
+            "id": "noite-velas",
+            "nome": "Noite à luz de velas em casa",
+            "descricao": "Um jantar especial, clima aconchegante e muito romance sem sair de casa.",
+            "valor": 150.0,
+            "imagem": "img/noite-velas.jpg",
+            "pix": "00020101021126680014br.gov.bcb.pix0114+55119847166400228NOITE A LUZ DE VELAS EM CASA5204000053039865406150.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62140510NOITEVELAS630434FD"
+        },
+        {
+            "id": "hotel-tres-estrelas",
+            "nome": "Hotel 3 estrelas",
+            "descricao": "Uma escapada romântica para sair da rotina e descansar a dois.",
+            "valor": 350.0,
+            "imagem": "img/hotel-tres-estrelas.jpg",
+            "pix": "00020101021126560014br.gov.bcb.pix0114+55119847166400216HOTEL 3 ESTRELAS5204000053039865406350.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62210517HOTELTRESESTRELAS6304DBD5"
+        },
+        {
+            "id": "aulas-forro",
+            "nome": "Aulas de forró",
+            "descricao": "Para aprender a dançar juntinhos e arrasar no arrasta-pé.",
+            "valor": 150.0,
+            "imagem": "img/aulas-forro.jpg",
+            "pix": "00020101021126540014br.gov.bcb.pix0114+55119847166400214AULAS DE FORRO5204000053039865406150.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62140510AULASFORRO63047CEB"
+        },
+        {
+            "id": "noite-sem-celular",
+            "nome": "Noite sem celular",
+            "descricao": "Uma noite para deixar as telas de lado e curtir a companhia um do outro.",
+            "valor": 80.0,
+            "imagem": "img/noite-sem-celular.jpg",
+            "pix": "00020101021126570014br.gov.bcb.pix0114+55119847166400217NOITE SEM CELULAR520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515NOITESEMCELULAR63041D75"
+        },
+        {
+            "id": "terapia-pizza",
+            "nome": "Terapia de casal com pizza",
+            "descricao": "Uma sessão de conversa, amor e pizza. A terapia mais saborosa!",
+            "valor": 100.0,
+            "imagem": "img/terapia-pizza.jpg",
+            "pix": "00020101021126660014br.gov.bcb.pix0114+55119847166400226TERAPIA DE CASAL COM PIZZA5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62160512TERAPIAPIZZA6304BC99"
+        },
+        {
+            "id": "sem-decidir-jantar",
+            "nome": "Um dia sem decidir o jantar",
+            "descricao": "Uma folga da eterna pergunta: o que vamos comer hoje?",
+            "valor": 80.0,
+            "imagem": "img/sem-decidir-jantar.jpg",
+            "pix": "00020101021126670014br.gov.bcb.pix0114+55119847166400227UM DIA SEM DECIDIR O JANTAR520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62200516SEMDECIDIRJANTAR6304A6C9"
+        },
+        {
+            "id": "massagem-marido",
+            "nome": "Massagem feita pelo marido",
+            "descricao": "Um momento relaxante com atendimento exclusivo e carinho caseiro.",
+            "valor": 50.0,
+            "imagem": "img/massagem-marido.jpg",
+            "pix": "00020101021126660014br.gov.bcb.pix0114+55119847166400226MASSAGEM FEITA PELO MARIDO520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62180514MASSAGEMMARIDO630498C2"
+        },
+        {
+            "id": "danca-sala",
+            "nome": "Dança de salão na sala",
+            "descricao": "Uma pista improvisada em casa para dançar juntinhos.",
+            "valor": 50.0,
+            "imagem": "img/danca-sala.jpg",
+            "pix": "00020101021126620014br.gov.bcb.pix0114+55119847166400222DANCA DE SALAO NA SALA520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62130509DANCASALA6304CB2A"
+        },
+        {
+            "id": "letacio-light",
+            "nome": "Letácio light – 2 espetinhos para cada um",
+            "descricao": "Jantar romântico light no Espetinho do Letácio: dois espetinhos para cada um.",
+            "valor": 50.0,
+            "imagem": "img/letacio-light.jpg",
+            "pix": "00020101021126800014br.gov.bcb.pix0114+55119847166400240LETACIO LIGHT  2 ESPETINHOS PARA CADA UM520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62160512LETACIOLIGHT6304C63D"
+        },
+        {
+            "id": "letacio-especial",
+            "nome": "Letácio especial – 4 espetinhos",
+            "descricao": "Uma versão especial do nosso jantar romântico no Espetinho do Letácio.",
+            "valor": 80.0,
+            "imagem": "img/letacio-especial.jpg",
+            "pix": "00020101021126700014br.gov.bcb.pix0114+55119847166400230LETACIO ESPECIAL  4 ESPETINHOS520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515LETACIOESPECIAL6304123E"
+        },
+        {
+            "id": "letacio-executivo",
+            "nome": "Letácio executivo – 6 espetinhos",
+            "descricao": "Um jantar executivo com seis espetinhos e muita satisfação.",
+            "valor": 120.0,
+            "imagem": "img/letacio-executivo.jpg",
+            "pix": "00020101021126710014br.gov.bcb.pix0114+55119847166400231LETACIO EXECUTIVO  6 ESPETINHOS5204000053039865406120.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62200516LETACIOEXECUTIVO63041B31"
+        },
+        {
+            "id": "letacio-esbanjamento",
+            "nome": "Letácio esbanjamento – 10 espetinhos",
+            "descricao": "Hoje é dia de esbanjar: dez espetinhos no Espetinho do Letácio!",
+            "valor": 180.0,
+            "imagem": "img/letacio-esbanjamento.jpg",
+            "pix": "00020101021126750014br.gov.bcb.pix0114+55119847166400235LETACIO ESBANJAMENTO  10 ESPETINHOS5204000053039865406180.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62230519LETACIOESBANJAMENTO63047ABF"
+        },
+        {
+            "id": "banquete-letacio",
+            "nome": "Banquete do Letácio – 15 espetinhos",
+            "descricao": "Um verdadeiro banquete para celebrar o amor e a fome!",
+            "valor": 250.0,
+            "imagem": "img/banquete-letacio.jpg",
+            "pix": "00020101021126740014br.gov.bcb.pix0114+55119847166400234BANQUETE DO LETACIO  15 ESPETINHOS5204000053039865406250.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515BANQUETELETACIO63042CD7"
+        },
+        {
+            "id": "menu-chef-letacio",
+            "nome": "Menu degustação do chef Letácio",
+            "descricao": "Uma experiência gastronômica exclusiva, assinada pelo renomado chef Letácio.",
+            "valor": 150.0,
+            "imagem": "img/menu-chef-letacio.jpg",
+            "pix": "00020101021126710014br.gov.bcb.pix0114+55119847166400231MENU DEGUSTACAO DO CHEF LETACIO5204000053039865406150.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515MENUCHEFLETACIO63045ACF"
+        },
+        {
+            "id": "caldo-verde",
+            "nome": "Caldo verde que cura ressaca",
+            "descricao": "A receita lendária para recuperar as energias depois de uma noite de festa.",
+            "valor": 80.0,
+            "imagem": "img/caldo-verde.jpg",
+            "pix": "00020101021126680014br.gov.bcb.pix0114+55119847166400228CALDO VERDE QUE CURA RESSACA520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62140510CALDOVERDE63040818"
+        },
+        {
+            "id": "fundo-bacon",
+            "nome": "Fundo de emergência do bacon",
+            "descricao": "Uma reserva especial para garantir que nenhum bacon perdido provoque lágrimas.",
+            "valor": 50.0,
+            "imagem": "img/fundo-bacon.jpg",
+            "pix": "00020101021126680014br.gov.bcb.pix0114+55119847166400228FUNDO DE EMERGENCIA DO BACON520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62140510FUNDOBACON6304DD2A"
+        },
+        {
+            "id": "rodizio-coxinha",
+            "nome": "Rodízio de coxinha",
+            "descricao": "Uma experiência de degustação com coxinhas para celebrar em grande estilo.",
+            "valor": 100.0,
+            "imagem": "img/rodizio-coxinha.jpg",
+            "pix": "00020101021126580014br.gov.bcb.pix0114+55119847166400218RODIZIO DE COXINHA5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62180514RODIZIOCOXINHA6304EEEE"
+        },
+        {
+            "id": "cafe-colonial",
+            "nome": "Café colonial na padaria",
+            "descricao": "Um café reforçado para começar o dia com muita alegria.",
+            "valor": 100.0,
+            "imagem": "img/cafe-colonial.jpg",
+            "pix": "00020101021126640014br.gov.bcb.pix0114+55119847166400224CAFE COLONIAL NA PADARIA5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62160512CAFECOLONIAL63049567"
+        },
+        {
+            "id": "miojo-bolonhesa",
+            "nome": "Miojo à bolonhesa",
+            "descricao": "Alta gastronomia instantânea para uma noite prática e saborosa.",
+            "valor": 50.0,
+            "imagem": "img/miojo-bolonhesa.jpg",
+            "pix": "00020101021126570014br.gov.bcb.pix0114+55119847166400217MIOJO A BOLONHESA520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62180514MIOJOBOLONHESA6304BF7F"
+        },
+        {
+            "id": "sangue-de-boi",
+            "nome": "Degustação de Sangue de Boi",
+            "descricao": "Uma degustação de vinhos finos para apreciadores exigentes.",
+            "valor": 80.0,
+            "imagem": "img/sangue-de-boi.jpg",
+            "pix": "00020101021126670014br.gov.bcb.pix0114+55119847166400227DEGUSTACAO DE SANGUE DE BOI520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62150511SANGUEDEBOI6304F41E"
+        },
+        {
+            "id": "piquenique-pao-queijo",
+            "nome": "Piquenique com pão de queijo",
+            "descricao": "Um momento gostoso ao ar livre, com pão de queijo e boa companhia.",
+            "valor": 80.0,
+            "imagem": "img/piquenique-pao-queijo.jpg",
+            "pix": "00020101021126680014br.gov.bcb.pix0114+55119847166400228PIQUENIQUE COM PAO DE QUEIJO520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62230519PIQUENIQUEPAOQUEIJO6304733E"
+        },
+        {
+            "id": "tour-enologico",
+            "nome": "Tour enológico no supermercado",
+            "descricao": "Uma jornada pelo universo dos vinhos, direto na adega do supermercado.",
+            "valor": 80.0,
+            "imagem": "img/tour-enologico.jpg",
+            "pix": "00020101021126700014br.gov.bcb.pix0114+55119847166400230TOUR ENOLOGICO NO SUPERMERCADO520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513TOURENOLOGICO6304855D"
+        },
+        {
+            "id": "noite-mexicana",
+            "nome": "Noite mexicana",
+            "descricao": "Uma noite temática com sabores mexicanos e muita diversão.",
+            "valor": 150.0,
+            "imagem": "img/noite-mexicana.jpg",
+            "pix": "00020101021126540014br.gov.bcb.pix0114+55119847166400214NOITE MEXICANA5204000053039865406150.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513NOITEMEXICANA630418DA"
+        },
+        {
+            "id": "airbnb-sem-ar",
+            "nome": "Airbnb sem ar-condicionado",
+            "descricao": "Uma hospedagem intimista, com calor humano e ventilação natural.",
+            "valor": 100.0,
+            "imagem": "img/airbnb-sem-ar.jpg",
+            "pix": "00020101021126660014br.gov.bcb.pix0114+55119847166400226AIRBNB SEM AR-CONDICIONADO5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62150511AIRBNBSEMAR6304C3BC"
+        },
+        {
+            "id": "parede-vizinho",
+            "nome": "Vista para a parede do vizinho",
+            "descricao": "Uma vista exclusiva e intimista, sem distrações com paisagens distantes.",
+            "valor": 50.0,
+            "imagem": "img/parede-vizinho.jpg",
+            "pix": "00020101021126700014br.gov.bcb.pix0114+55119847166400230VISTA PARA A PAREDE DO VIZINHO520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513PAREDEVIZINHO6304CCC9"
+        },
+        {
+            "id": "suite-ventilador",
+            "nome": "Suíte presidencial com ventilador",
+            "descricao": "Conforto presidencial com ventilação clássica e charme de outros tempos.",
+            "valor": 150.0,
+            "imagem": "img/suite-ventilador.jpg",
+            "pix": "00020101021126730014br.gov.bcb.pix0114+55119847166400233SUITE PRESIDENCIAL COM VENTILADOR5204000053039865406150.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515SUITEVENTILADOR630458A0"
+        },
+        {
+            "id": "checkin-checkout",
+            "nome": "Check-in às 15h e checkout às 10h",
+            "descricao": "Uma hospedagem expressa para aproveitar cada minuto do descanso.",
+            "valor": 80.0,
+            "imagem": "img/checkin-checkout.jpg",
+            "pix": "00020101021126730014br.gov.bcb.pix0114+55119847166400233CHECK-IN AS 15H E CHECKOUT AS 10H520400005303986540580.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515CHECKINCHECKOUT63041BF6"
+        },
+        {
+            "id": "piscina-plastico",
+            "nome": "Piscina de plástico",
+            "descricao": "Um day use refrescante com toda a exclusividade do quintal.",
+            "valor": 100.0,
+            "imagem": "img/piscina-plastico.jpg",
+            "pix": "00020101021126590014br.gov.bcb.pix0114+55119847166400219PISCINA DE PLASTICO5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62190515PISCINAPLASTICO6304FD86"
+        },
+        {
+            "id": "primeira-classe-carro",
+            "nome": "Primeira classe no banco da frente",
+            "descricao": "Uma viagem com vista privilegiada e cinto de segurança incluso.",
+            "valor": 50.0,
+            "imagem": "img/primeira-classe-carro.jpg",
+            "pix": "00020101021126740014br.gov.bcb.pix0114+55119847166400234PRIMEIRA CLASSE NO BANCO DA FRENTE520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62230519PRIMEIRACLASSECARRO63041A03"
+        },
+        {
+            "id": "spa-sala",
+            "nome": "Spa na sala de casa",
+            "descricao": "Um dia de relaxamento com estrutura própria e conforto doméstico.",
+            "valor": 100.0,
+            "imagem": "img/spa-sala.jpg",
+            "pix": "00020101021126590014br.gov.bcb.pix0114+55119847166400219SPA NA SALA DE CASA5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62110507SPASALA63041023"
+        },
+        {
+            "id": "motorista-particular",
+            "nome": "Motorista particular",
+            "descricao": "Transporte exclusivo para os recém-casados, com motorista à disposição.",
+            "valor": 150.0,
+            "imagem": "img/motorista-particular.jpg",
+            "pix": "00020101021126600014br.gov.bcb.pix0114+55119847166400220MOTORISTA PARTICULAR5204000053039865406150.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62230519MOTORISTAPARTICULAR6304845F"
+        },
+        {
+            "id": "cruzeiro-billings",
+            "nome": "Cruzeiro pela represa Billings",
+            "descricao": "Uma aventura náutica inesquecível pelas águas da represa.",
+            "valor": 100.0,
+            "imagem": "img/cruzeiro-billings.jpg",
+            "pix": "00020101021126700014br.gov.bcb.pix0114+55119847166400230CRUZEIRO PELA REPRESA BILLINGS5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62200516CRUZEIROBILLINGS6304A1C4"
+        },
+        {
+            "id": "expedicao-wifi",
+            "nome": "Expedição para encontrar o Wi-Fi",
+            "descricao": "Uma jornada de exploração em busca do sinal perfeito.",
+            "valor": 50.0,
+            "imagem": "img/expedicao-wifi.jpg",
+            "pix": "00020101021126720014br.gov.bcb.pix0114+55119847166400232EXPEDICAO PARA ENCONTRAR O WI-FI520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513EXPEDICAOWIFI6304F9A4"
+        },
+        {
+            "id": "sem-lavar-louca",
+            "nome": "Vale uma semana sem lavar louça",
+            "descricao": "Uma semana de merecido descanso das tarefas domésticas.",
+            "valor": 100.0,
+            "imagem": "img/sem-lavar-louca.jpg",
+            "pix": "00020101021126710014br.gov.bcb.pix0114+55119847166400231VALE UMA SEMANA SEM LAVAR LOUCA5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513SEMLAVARLOUCA63046671"
         }
     ]
 }
