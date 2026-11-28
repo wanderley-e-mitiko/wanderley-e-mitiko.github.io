@@ -20,9 +20,21 @@
             padding: 40px 20px;
         }
 
+        #listaPresentes {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(min(100%, 300px), 360px));
+            justify-content: center;
+            align-items: stretch;
+            gap: 24px;
+            max-width: 1500px;
+            margin: 0 auto;
+        }
+        
         .presente {
-            max-width: 350px;
-            margin: auto;
+            width: 100%;
+            max-width: 360px;
+            margin: 0;
             background: white;
             border-radius: 16px;
             overflow: hidden;
