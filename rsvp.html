@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f5">
+  <meta name="description" content="Confirme sua presença no casamento de Wanderley e Mitiko, em 21 de fevereiro de 2027.">
+  <title>Confirme sua presença — Wanderley &amp; Mitiko</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <style>
+    .rsvp-page {
+      min-height: calc(100vh - 68px);
+      padding: 145px 0 90px;
+      background:
+        radial-gradient(ellipse at 12% 15%, #fbe8e8 0, transparent 34%),
+        radial-gradient(ellipse at 88% 75%, #fff1e8 0, transparent 32%),
+        #fffdfb;
+    }
+    .rsvp-card {
+      max-width: 760px;
+      margin: 2.5rem auto 0;
+      padding: clamp(1.25rem, 4vw, 2.5rem);
+      background: rgba(255, 255, 255, .88);
+      border: 1px solid #f0dfd9;
+      box-shadow: 0 18px 50px #68373a0f;
+    }
+    .rsvp-form-frame {
+      width: 100%;
+      min-height: 527px;
+      border: 0;
+      display: block;
+    }
+    .rsvp-back {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: .85rem;
+    }
+    .rsvp-back:hover { color: var(--pink); }
+    @media (max-width: 767.98px) {
+      .rsvp-page { padding: 112px 0 65px; }
+      .rsvp-card { margin-top: 1.75rem; padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">W <span>&amp;</span> M</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+        aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="index.html#historia">Nossa história</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#celebracao">A celebração</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#local">Local</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#presentes">Presentes</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="rsvp.html">Confirme presença</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="rsvp-page">
+      <div class="container narrow text-center">
+        <span class="flower">✿</span>
+        <p class="eyebrow">VAI SER BOM TER VOCÊ COM A GENTE</p>
+        <h2>Podemos contar<br><em>com a sua presença?</em></h2>
+        <p class="lead-copy">
+          Para nos ajudar a organizar tudo com carinho, pedimos que confirme sua presença.
+          Cada resposta vale para a família ou grupo identificado no convite.
+        </p>
+
+        <div class="rsvp-card text-start">
+          <iframe
+            data-tally-src="https://tally.so/embed/X50NlY?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+            loading="lazy"
+            width="100%"
+            height="527"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0"
+            title="RSVP - Casamento Wanderley e Mitiko"
+            class="rsvp-form-frame">
+          </iframe>
+        </div>
+
+        <p class="small-note mt-4">Wanderley &amp; Mitiko · 21 de fevereiro de 2027</p>
+        <a class="rsvp-back" href="index.html">← Voltar ao site do casamento</a>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="container text-center">
+        <p class="eyebrow light">21 · 02 · 2027</p>
+        <h2>Esperamos você<br><em>para celebrar com a gente.</em></h2>
+        <p>Wanderley &amp; Mitiko</p>
+        <span class="flower">✿</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer text-center">Feito com carinho · Wanderley &amp; Mitiko · 2027</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    var d = document;
+    var w = "https://tally.so/widgets/embed.js";
+    var v = function () {
+      if (typeof Tally !== "undefined") {
+        Tally.loadEmbeds();
+      } else {
+        d.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(function (e) {
+          e.src = e.dataset.tallySrc;
+        });
+      }
+    };
+    if (typeof Tally !== "undefined") {
+      v();
+    } else if (d.querySelector('script[src="' + w + '"]') == null) {
+      var s = d.createElement("script");
+      s.src = w;
+      s.onload = v;
+      s.onerror = v;
+      d.body.appendChild(s);
+    }
+  </script>
+</body>
+</html>
