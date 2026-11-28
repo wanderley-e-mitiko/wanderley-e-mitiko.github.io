@@ -80,7 +80,7 @@
         {
             "id": "foz-iguacu",
             "nome": "Foz do Iguaçu",
-            "descricao": "Uma ajuda para conhecer as cataratas e viver essa aventura juntos.",
+            "descricao": "Uma ajuda para reviver a aventura das cataratas e da muamba do outro lado da ponte.",
             "valor": 200.0,
             "imagem": "img/foz-iguacu.jpg",
             "pix": "00020101021126530014br.gov.bcb.pix0114+55119847166400213FOZ DO IGUACU5204000053039865406200.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62130509FOZIGUACU6304A766"
@@ -204,6 +204,14 @@
             "valor": 50.0,
             "imagem": "img/massagem-marido.jpg",
             "pix": "00020101021126660014br.gov.bcb.pix0114+55119847166400226MASSAGEM FEITA PELO MARIDO520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62180514MASSAGEMMARIDO630498C2"
+        },
+        {
+            "id": "massagem-no-marido",
+            "nome": "Agora é a vez do marido",
+            "descricao": "Porque ele também merece relaxar! Uma sessão de massagem caprichada, com direito a carinho e descanso.",
+            "valor": 50.0,
+            "imagem": "img/massagem-no-marido.jpg",
+            "pix": "00020101021126630014br.gov.bcb.pix0114+55119847166400223AGORA E A VEZ DO MARIDO520400005303986540550.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62200516MASSAGEMNOMARIDO63041E93"
         },
         {
             "id": "danca-sala",
@@ -420,6 +428,14 @@
             "valor": 100.0,
             "imagem": "img/sem-lavar-louca.jpg",
             "pix": "00020101021126710014br.gov.bcb.pix0114+55119847166400231VALE UMA SEMANA SEM LAVAR LOUCA5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62170513SEMLAVARLOUCA63046671"
+        },
+        {
+            "id": "um-milhao-de-milhas",
+            "nome": "Uma parcela do milhão de milhas",
+            "descricao": "Ajude os noivos a juntar um milhão de milhas para dar a volta ao mundo sem gastar com passagens! Cada contribuição nos deixa um pouquinho mais perto de conhecer o planeta inteiro — e de descobrir se existe mesmo passagem grátis ou se isso é só uma lenda dos programas de fidelidade. ✈️",
+            "valor": 100.0,
+            "imagem": "img/um-milhao-de-milhas.jpg",
+            "pix": "00020101021126710014br.gov.bcb.pix0114+55119847166400231UMA PARCELA DO MILHAO DE MILHAS5204000053039865406100.005802BR5918WANDERLEY E MITIKO6009SAO PAULO62200516UMMILHAODEMILHAS63043D0F"
         }
     ]
 }
