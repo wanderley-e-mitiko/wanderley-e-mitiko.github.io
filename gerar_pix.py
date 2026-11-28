@@ -18,6 +18,17 @@ def normalizar(texto, limite):
     return texto.upper()[:limite]
 
 
+
+def normalizar_txid(identificador):
+    """Gera um TXID válido: somente letras/números e no máximo 25 caracteres."""
+    txid = re.sub(r"[^A-Za-z0-9]", "", str(identificador)).upper()
+
+    if not txid:
+        raise ValueError(f"ID {identificador!r} não gera um TXID válido")
+
+    return txid[:25]
+
+
 def tlv(tag, valor):
     """Campo EMV: ID + tamanho (2 dígitos) + conteúdo."""
     valor = str(valor)
@@ -170,6 +181,8 @@ def gerar_todos_pix():
         exist_ok=True
     )
 
+    txids_usados = {}
+
     for presente in dados["presentes"]:
 
         identificador = presente["id"]
@@ -179,12 +192,21 @@ def gerar_todos_pix():
             / f"qr_{identificador}.png"
         )
 
+        txid = normalizar_txid(identificador)
+        if txid in txids_usados:
+            raise ValueError(
+                f"TXID duplicado após normalização: {identificador!r} e "
+                f"{txids_usados[txid]!r} geram {txid!r}. "
+                "Ajuste um dos IDs no JSON."
+            )
+        txids_usados[txid] = identificador
+
         payload = gerar_pix(
             chave=pix["chave"],
             nome=pix["nome"],
             cidade=pix["cidade"],
             valor=presente["valor"],
-            txid=identificador.upper(),
+            txid=txid,
             descricao=presente["nome"],
             arquivo=str(arquivo_qr)
         )
