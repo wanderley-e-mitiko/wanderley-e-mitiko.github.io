@@ -10,3 +10,69 @@
 .pix-demo>span{font-size:.62rem;letter-spacing:.13em;font-weight:700;color:#b34c69}
 .pix-demo code{font-size:.9rem;color:var(--ink);overflow-wrap:anywhere}
 .pix-demo small{font-size:.75rem;color:var(--muted)}
+
+
+/* Ajustes responsivos para preservar o casal na foto principal e melhorar a legenda */
+@media (min-width: 768px) {
+    .hero-bg {
+        background: #514237;
+        transform: none;
+        overflow: hidden;
+    }
+
+    .hero-bg::before,
+    .hero-bg::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url('../img/casal-igreja.jpg');
+        background-repeat: no-repeat;
+    }
+
+    /* Preenche as laterais com a mesma foto suavemente desfocada */
+    .hero-bg::before {
+        background-size: cover;
+        background-position: center 43%;
+        filter: blur(16px);
+        transform: scale(1.08);
+        opacity: .9;
+    }
+
+    /* Mantém a foto original inteira e nítida no centro */
+    .hero-bg::after {
+        background-size: auto 100%;
+        background-position: center;
+        background-color: transparent;
+    }
+}
+
+/* No celular, mantém o enquadramento que já estava funcionando */
+@media (max-width: 767.98px) {
+    .hero-bg {
+        background: url('../img/casal-igreja.jpg') 53% center / cover no-repeat;
+        transform: scale(1.02);
+    }
+
+    .hero-bg::before,
+    .hero-bg::after {
+        display: none;
+    }
+}
+
+/* A legenda passa para uma faixa clara abaixo da foto, sem competir com o fundo */
+.photo-frame {
+    padding-bottom: 12px;
+}
+
+.photo-frame span {
+    position: relative;
+    display: block;
+    left: auto;
+    bottom: auto;
+    z-index: 2;
+    padding: 14px 12px 2px;
+    color: var(--ink);
+    background: #fffdfb;
+    text-shadow: none;
+    font: italic 1rem var(--serif);
+}
